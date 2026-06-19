@@ -13,7 +13,7 @@
     "ic-styled": "~1.1.0"
   },
   "devDependencies": {
-    "grunt": "~0.4.1",
+    "grunt": "~1.6.2",
     "grunt-ember-templates": "~0.4.17",
     "grunt-contrib-watch": "~0.5.3",
     "grunt-contrib-concat": "~0.3.0",
